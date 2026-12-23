@@ -41,5 +41,8 @@
     "*.{js,vue}": "eslint"
   },
   "type": "module",
-  "packageManager": "npm@12.0.2"
+  "packageManager": "npm@12.0.2",
+  "overrides": {
+    "postcss-selector-parser": "7.1.8"
+  }
 }
