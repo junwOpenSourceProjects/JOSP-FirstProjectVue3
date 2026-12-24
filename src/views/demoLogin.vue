@@ -64,7 +64,6 @@ export default {
         // 注意一下，上面是需要同时提交表单的
         // this.loginForm
         (res) => {
-          console.log("我是返回的结果", res);
           if (res.code === 1) {
             // 这里注意字符串和数字的区别
             this.$message({
@@ -82,8 +81,11 @@ export default {
             });
           }
         },
-        (err) => {
-          console.log("登录错误", err);
+        () => {
+          this.$message({
+            message: "登录失败",
+            type: "error",
+          });
         }
       );
     },

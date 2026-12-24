@@ -181,9 +181,7 @@ export default {
       this.$refs[formName].validate((valid) => {
         if (valid) {
           alert("submit!");
-          // console.log("我是数据", JSON.stringify(formName));
         } else {
-          console.log("error submit!!");
           return false;
         }
       });
@@ -193,7 +191,6 @@ export default {
       this.dialogVisible = false; // 清空后关闭表单
     },
     queryData() {
-      console.log("我是请求");
       axiosRequest
         .get("/MergeDatabase", {
           params: {
@@ -202,14 +199,12 @@ export default {
           },
         })
         .then((res) => {
-          console.log(res);
           this.tableData = res.data.records;
           this.currentPage = res.data.current;
           this.pageTotal = res.data.total;
         });
     },
     deleteLine(data) {
-      console.log("我是数据：" + JSON.stringify(data));
       axiosRequest.delete("/MergeDatabase/" + data.rank).then((res) => {
         if (res.code === "1") {
           this.$message.error(res.data);
@@ -233,12 +228,10 @@ export default {
     },
     openDialog(row) {
       this.dialogVisible = true;
-      console.log("我是当前行：", JSON.stringify(row));
       this.dialogData = JSON.parse(JSON.stringify(row)); // 深拷贝
       // if (this.dialogData.id) {
       //   // 更新
       //   axiosRequest.put("/api/user", this.dialogData).then((res) => {
-      //     console.log(res);
       //     if (res.data.code === "0") {
       //       this.$message.success(res.data.message);
       //     } else {
@@ -250,7 +243,6 @@ export default {
       // } else {
       //   // 新增
       //   axiosRequest.post("/api/user", this.dialogData).then((res) => {
-      //     console.log(res);
       //     if (res.data.code === "0") {
       //       this.$message.success(res.data.message);
       //     } else {

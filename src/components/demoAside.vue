@@ -62,9 +62,6 @@ export default {
       defaultPath: this.$route.path,
     };
   },
-  created() {
-    console.log("我是路由：", this.$route.path);
-  },
 };
 </script>
 

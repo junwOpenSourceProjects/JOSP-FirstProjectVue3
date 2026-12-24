@@ -54,10 +54,6 @@
 <script>
 export default {
   userName: "demoHeader",
-  created() {
-    console.log("我是结果", this.$store.state.userToken);
-    // const userToken = JSON.parse(window.sessionStorage.getItem("userToken"));
-  },
   data() {
     return {
       // 获取对话中拿到的token用户信息
@@ -69,9 +65,6 @@ export default {
       // 按理来说要清除token，但是这里没有token，所以先不写
       this.$router.push("/login");
     },
-  },
-  mounted() {
-    console.log("我是结果", this.userToken);
   },
 };
 </script>

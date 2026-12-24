@@ -77,7 +77,6 @@ export default {
       // 因为后台没有区分二者，所以这里直接使用登录的接口
       axiosRequest.post("/user/login", this.loginForm).then(
         (res) => {
-          console.log("我是返回的结果", res);
           if (res.code === 1) {
             // 这里注意字符串和数字的区别
             this.$message({
@@ -93,8 +92,11 @@ export default {
             });
           }
         },
-        (err) => {
-          console.log("注册错误", err);
+        () => {
+          this.$message({
+            message: "注册失败",
+            type: "error",
+          });
         }
       );
     },

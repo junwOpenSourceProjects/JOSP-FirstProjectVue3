@@ -1,8 +1,8 @@
 # 🚀 JOSP-FirstProjectVue3 - 用户登录注册系统前端
 
-![Vue](https://img.shields.io/badge/Vue-3.2.13-4FC08D?style=flat-square&logo=vue.js)
-![Element Plus](https://img.shields.io/badge/Element%20Plus-2.11.0-409EFF?style=flat-square&logo=element)
-![Vuex](https://img.shields.io/badge/Vuex-4.0.0-4FC08D?style=flat-square)
+![Vue](https://img.shields.io/badge/Vue-3.5.48-4FC08D?style=flat-square&logo=vue.js)
+![Element Plus](https://img.shields.io/badge/Element%20Plus-2.14.10-409EFF?style=flat-square&logo=element)
+![Vuex](https://img.shields.io/badge/Vuex-4.1.0-4FC08D?style=flat-square)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)
 
 > Vue3前端 - 用户登录注册演示系统
@@ -61,13 +61,15 @@ graph TB
 
 | 技术 | 版本 | 说明 |
 |------|------|------|
-| Vue | 3.2.13 | 渐进式JavaScript框架 |
-| Vue CLI | 5.0.0 | Vue项目脚手架 |
-| Element Plus | 2.11.0 | Vue3 UI组件库 |
-| Vuex | 4.0.0 | Vue3状态管理 |
-| Vue Router | 4.0.3 | Vue3官方路由 |
-| Axios | 1.13.5 | HTTP客户端 |
-| Core-js | 3.8.3 | JavaScript polyfill |
+| Vue | 3.5.48 | 渐进式JavaScript框架 |
+| Vite | 8.4.5 | 前端构建工具 |
+| Element Plus | 2.14.10 | Vue3 UI组件库 |
+| Vuex | 4.1.0 | Vue3状态管理 |
+| Vue Router | 5.7.6 | Vue3官方路由 |
+| Axios | 1.22.0 | HTTP客户端 |
+| Core-js | 3.52.0 | JavaScript polyfill |
+| Vitest | 5.1.2 | 单元测试框架 |
+| vue-tsc | 3.4.4 | Vue 类型检查 |
 
 ## 💡 核心功能模块
 
@@ -156,8 +158,11 @@ JOSP-FirstProjectVue3/
 │   ├── assets/           # 静态资源
 │   ├── App.vue          # 根组件
 │   └── main.js          # 入口文件
+├── tests/               # Vitest 单元测试
 ├── package.json         # 项目依赖
-└── vue.config.js        # Vue CLI配置
+├── vite.config.js       # Vite 配置
+├── vitest.config.js     # Vitest 配置
+└── tsconfig.json        # TypeScript 配置
 ```
 
 ## 🚀 快速开始
@@ -184,6 +189,12 @@ npm run build
 
 # 代码检查
 npm run lint
+
+# 类型检查
+npm run typecheck
+
+# 单元测试
+npm run test
 ```
 
 ## 📁 项目结构
